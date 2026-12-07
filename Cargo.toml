@@ -1,0 +1,15 @@
+[package]
+name = "egraph-lns"
+version = "0.1.0"
+edition = "2021"
+license = "MIT"
+repository = "https://github.com/asjames18/egraph-lns"
+description = "Anytime Joint-Share Large Neighborhood Search (LNS) DAG extractor for e-graphs (egraph-serialize)"
+keywords = ["egraph", "extraction", "dag", "lns", "optimization"]
+categories = ["algorithms", "compilers"]
+readme = "README.md"
+
+[dependencies]
+egraph-serialize = { git = "https://github.com/egraphs-good/egraph-serialize", rev = "951b829a434f4008c7b45ba4ac0da1037d2da90" }
+indexmap = "2.0"
+rustc-hash = "1.1"

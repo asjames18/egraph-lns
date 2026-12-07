@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 528" width="920" height="528" font-family="Inter, system-ui, -apple-system, sans-serif">
+  <rect width="920" height="528" fill="#0f172a" rx="10"/>
+  <text x="24" y="34" fill="#f8fafc" font-size="18" font-weight="700">Full 342-Instance extraction-gym Corpus Audit @ 50 ms (6.89 s wall)</text>
+  <text x="24" y="56" fill="#94a3b8" font-size="12">Joint-Share-LNS vs upstream faster-greedy-dag across all 14 families: 77W – 264T – 0L + 1 FGD timeout solve (342/342 verified acyclic)</text>
+  <rect x="585" y="22" width="12" height="12" rx="2" fill="#22c55e"/>
+  <text x="602" y="32" fill="#e2e8f0" font-size="11">Win</text>
+  <rect x="650" y="22" width="12" height="12" rx="2" fill="#f59e0b"/>
+  <text x="667" y="32" fill="#e2e8f0" font-size="11">FGD timeout solve</text>
+  <rect x="785" y="22" width="12" height="12" rx="2" fill="#334155"/>
+  <text x="802" y="32" fill="#e2e8f0" font-size="11">Tie (0 Losses)</text>
+  <text x="145" y="101" fill="#e2e8f0" font-size="12" text-anchor="end">babble (173)</text>
+  <rect x="155.0" y="89" width="81.1" height="16" fill="#22c55e"/>
+  <rect x="236.1" y="89" width="528.9" height="16" fill="#334155"/>
+  <text x="775" y="101" fill="#cbd5e1" font-size="11">23W / 150T / 0L</text>
+  <text x="145" y="129" fill="#e2e8f0" font-size="12" text-anchor="end">herbie (18)</text>
+  <rect x="155.0" y="117" width="508.3" height="16" fill="#22c55e"/>
+  <rect x="663.3" y="117" width="101.7" height="16" fill="#334155"/>
+  <text x="775" y="129" fill="#cbd5e1" font-size="11">15W / 3T / 0L</text>
+  <text x="145" y="157" fill="#e2e8f0" font-size="12" text-anchor="end">lean-egg (29)</text>
+  <rect x="155.0" y="145" width="189.3" height="16" fill="#22c55e"/>
+  <rect x="344.3" y="145" width="420.7" height="16" fill="#334155"/>
+  <text x="775" y="157" fill="#cbd5e1" font-size="11">9W / 20T / 0L</text>
+  <text x="145" y="185" fill="#e2e8f0" font-size="12" text-anchor="end">tensat (10)</text>
+  <rect x="155.0" y="173" width="488.0" height="16" fill="#22c55e"/>
+  <rect x="643.0" y="173" width="122.0" height="16" fill="#334155"/>
+  <text x="775" y="185" fill="#cbd5e1" font-size="11">8W / 2T / 0L</text>
+  <text x="145" y="213" fill="#e2e8f0" font-size="12" text-anchor="end">eggcc-bril (36)</text>
+  <rect x="155.0" y="201" width="101.7" height="16" fill="#22c55e"/>
+  <rect x="256.7" y="201" width="508.3" height="16" fill="#334155"/>
+  <text x="775" y="213" fill="#cbd5e1" font-size="11">6W / 30T / 0L</text>
+  <text x="145" y="241" fill="#e2e8f0" font-size="12" text-anchor="end">maxsat (6)</text>
+  <rect x="155.0" y="229" width="610.0" height="16" fill="#22c55e"/>
+  <text x="775" y="241" fill="#cbd5e1" font-size="11">6W / 0T / 0L</text>
+  <text x="145" y="269" fill="#e2e8f0" font-size="12" text-anchor="end">rover (9)</text>
+  <rect x="155.0" y="257" width="271.1" height="16" fill="#22c55e"/>
+  <rect x="426.1" y="257" width="338.9" height="16" fill="#334155"/>
+  <text x="775" y="269" fill="#cbd5e1" font-size="11">4W / 5T / 0L</text>
+  <text x="145" y="297" fill="#e2e8f0" font-size="12" text-anchor="end">set_covering (4)</text>
+  <rect x="155.0" y="285" width="457.5" height="16" fill="#22c55e"/>
+  <rect x="612.5" y="285" width="152.5" height="16" fill="#f59e0b"/>
+  <text x="775" y="297" fill="#cbd5e1" font-size="11">3W / 0T / 0L (+1 timeout)</text>
+  <text x="145" y="325" fill="#e2e8f0" font-size="12" text-anchor="end">dummy_examples (3)</text>
+  <rect x="155.0" y="313" width="406.7" height="16" fill="#22c55e"/>
+  <rect x="561.7" y="313" width="203.3" height="16" fill="#334155"/>
+  <text x="775" y="325" fill="#cbd5e1" font-size="11">2W / 1T / 0L</text>
+  <text x="145" y="353" fill="#e2e8f0" font-size="12" text-anchor="end">impress (1)</text>
+  <rect x="155.0" y="341" width="610.0" height="16" fill="#22c55e"/>
+  <text x="775" y="353" fill="#cbd5e1" font-size="11">1W / 0T / 0L</text>
+  <text x="145" y="381" fill="#e2e8f0" font-size="12" text-anchor="end">egg (28)</text>
+  <rect x="155.0" y="369" width="610.0" height="16" fill="#334155"/>
+  <text x="775" y="381" fill="#cbd5e1" font-size="11">0W / 28T / 0L</text>
+  <text x="145" y="409" fill="#e2e8f0" font-size="12" text-anchor="end">flexc (14)</text>
+  <rect x="155.0" y="397" width="610.0" height="16" fill="#334155"/>
+  <text x="775" y="409" fill="#cbd5e1" font-size="11">0W / 14T / 0L</text>
+  <text x="145" y="437" fill="#e2e8f0" font-size="12" text-anchor="end">diospyros (10)</text>
+  <rect x="155.0" y="425" width="610.0" height="16" fill="#334155"/>
+  <text x="775" y="437" fill="#cbd5e1" font-size="11">0W / 10T / 0L</text>
+  <text x="145" y="465" fill="#e2e8f0" font-size="12" text-anchor="end">constructed (1)</text>
+  <rect x="155.0" y="453" width="610.0" height="16" fill="#334155"/>
+  <text x="775" y="465" fill="#cbd5e1" font-size="11">0W / 1T / 0L</text>
+  <text x="24" y="514" fill="#64748b" font-size="10.5">Bar length normalized to 100% of each family; every single family has 0 regressions vs both faster-greedy-dag and bottom-up.</text>
+</svg>

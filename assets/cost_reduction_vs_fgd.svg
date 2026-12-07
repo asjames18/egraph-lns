@@ -1,0 +1,92 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 674" width="920" height="674" font-family="Inter, system-ui, -apple-system, sans-serif">
+  <rect width="920" height="674" fill="#0f172a" rx="10"/>
+  <text x="24" y="34" fill="#f8fafc" font-size="18" font-weight="700">Joint-Share-LNS vs Upstream Rust faster-greedy-dag (18W – 9T – 0L)</text>
+  <text x="24" y="56" fill="#94a3b8" font-size="12">Relative DAG-cost reduction (%) on all 18 winning instances of the 27-instance benchmark suite (0 regressions)</text>
+  <rect x="660" y="22" width="12" height="12" rx="2" fill="#38bdf8"/>
+  <text x="678" y="32" fill="#e2e8f0" font-size="11">500 ms budget</text>
+  <rect x="780" y="22" width="12" height="12" rx="2" fill="#2563eb"/>
+  <text x="798" y="32" fill="#e2e8f0" font-size="11">50 ms budget</text>
+  <line x1="265.0" y1="74" x2="265.0" y2="626" stroke="#1e293b" stroke-width="1"/>
+  <text x="265.0" y="642" fill="#94a3b8" font-size="11" text-anchor="middle">0%</text>
+  <line x1="398.8" y1="74" x2="398.8" y2="626" stroke="#1e293b" stroke-width="1"/>
+  <text x="398.8" y="642" fill="#94a3b8" font-size="11" text-anchor="middle">20%</text>
+  <line x1="532.5" y1="74" x2="532.5" y2="626" stroke="#1e293b" stroke-width="1"/>
+  <text x="532.5" y="642" fill="#94a3b8" font-size="11" text-anchor="middle">40%</text>
+  <line x1="666.2" y1="74" x2="666.2" y2="626" stroke="#1e293b" stroke-width="1"/>
+  <text x="666.2" y="642" fill="#94a3b8" font-size="11" text-anchor="middle">60%</text>
+  <line x1="800.0" y1="74" x2="800.0" y2="626" stroke="#1e293b" stroke-width="1"/>
+  <text x="800.0" y="642" fill="#94a3b8" font-size="11" text-anchor="middle">80%</text>
+  <text x="255" y="100" fill="#e2e8f0" font-size="11.5" text-anchor="end">set_covering/chess</text>
+  <rect x="265" y="87" width="510.4" height="16" rx="3" fill="#38bdf8" opacity="0.88"/>
+  <rect x="265" y="90" width="404.8" height="10" rx="2" fill="#2563eb"/>
+  <text x="783.4" y="99" fill="#f8fafc" font-size="11" font-weight="600">-76.3% (50ms: -60.5%)</text>
+  <text x="255" y="130" fill="#e2e8f0" font-size="11.5" text-anchor="end">maxsat/maxcut-140-630-0.7-39</text>
+  <rect x="265" y="117" width="491.5" height="16" rx="3" fill="#38bdf8" opacity="0.88"/>
+  <rect x="265" y="120" width="478.7" height="10" rx="2" fill="#2563eb"/>
+  <text x="764.5" y="129" fill="#f8fafc" font-size="11" font-weight="600">-73.5% (50ms: -71.6%)</text>
+  <text x="255" y="160" fill="#e2e8f0" font-size="11.5" text-anchor="end">maxsat/maxcut-140-630-0.7-1</text>
+  <rect x="265" y="147" width="484.0" height="16" rx="3" fill="#38bdf8" opacity="0.88"/>
+  <rect x="265" y="150" width="455.4" height="10" rx="2" fill="#2563eb"/>
+  <text x="757.0" y="159" fill="#f8fafc" font-size="11" font-weight="600">-72.4% (50ms: -68.1%)</text>
+  <text x="255" y="190" fill="#e2e8f0" font-size="11.5" text-anchor="end">maxsat/s2v140c2600-1</text>
+  <rect x="265" y="177" width="436.7" height="16" rx="3" fill="#38bdf8" opacity="0.88"/>
+  <rect x="265" y="180" width="431.6" height="10" rx="2" fill="#2563eb"/>
+  <text x="709.7" y="189" fill="#f8fafc" font-size="11" font-weight="600">-65.3% (50ms: -64.5%)</text>
+  <text x="255" y="220" fill="#e2e8f0" font-size="11.5" text-anchor="end">maxsat/s2v140c2600-3</text>
+  <rect x="265" y="207" width="429.5" height="16" rx="3" fill="#38bdf8" opacity="0.88"/>
+  <rect x="265" y="210" width="423.4" height="10" rx="2" fill="#2563eb"/>
+  <text x="702.5" y="219" fill="#f8fafc" font-size="11" font-weight="600">-64.2% (50ms: -63.3%)</text>
+  <text x="255" y="250" fill="#e2e8f0" font-size="11.5" text-anchor="end">maxsat/johnson8-4-4.clq</text>
+  <rect x="265" y="237" width="391.2" height="16" rx="3" fill="#38bdf8" opacity="0.88"/>
+  <rect x="265" y="240" width="391.2" height="10" rx="2" fill="#2563eb"/>
+  <text x="664.2" y="249" fill="#f8fafc" font-size="11" font-weight="600">-58.5%</text>
+  <text x="255" y="280" fill="#e2e8f0" font-size="11.5" text-anchor="end">eggcc-bril/nested_call</text>
+  <rect x="265" y="267" width="325.9" height="16" rx="3" fill="#38bdf8" opacity="0.88"/>
+  <rect x="265" y="270" width="325.9" height="10" rx="2" fill="#2563eb"/>
+  <text x="598.9" y="279" fill="#f8fafc" font-size="11" font-weight="600">-48.7%</text>
+  <text x="255" y="310" fill="#e2e8f0" font-size="11.5" text-anchor="end">set_covering/mushroom</text>
+  <rect x="265" y="297" width="290.8" height="16" rx="3" fill="#38bdf8" opacity="0.88"/>
+  <rect x="265" y="300" width="261.7" height="10" rx="2" fill="#2563eb"/>
+  <text x="563.8" y="309" fill="#f8fafc" font-size="11" font-weight="600">-43.5% (50ms: -39.1%)</text>
+  <text x="255" y="340" fill="#e2e8f0" font-size="11.5" text-anchor="end">herbie/5421</text>
+  <rect x="265" y="327" width="265.3" height="16" rx="3" fill="#38bdf8" opacity="0.88"/>
+  <rect x="265" y="330" width="265.3" height="10" rx="2" fill="#2563eb"/>
+  <text x="538.3" y="339" fill="#f8fafc" font-size="11" font-weight="600">-39.7%</text>
+  <text x="255" y="370" fill="#e2e8f0" font-size="11.5" text-anchor="end">herbie/2953</text>
+  <rect x="265" y="357" width="229.2" height="16" rx="3" fill="#38bdf8" opacity="0.88"/>
+  <rect x="265" y="360" width="226.1" height="10" rx="2" fill="#2563eb"/>
+  <text x="502.2" y="369" fill="#f8fafc" font-size="11" font-weight="600">-34.3%</text>
+  <text x="255" y="400" fill="#e2e8f0" font-size="11.5" text-anchor="end">herbie/2232</text>
+  <rect x="265" y="387" width="222.9" height="16" rx="3" fill="#38bdf8" opacity="0.88"/>
+  <rect x="265" y="390" width="222.9" height="10" rx="2" fill="#2563eb"/>
+  <text x="495.9" y="399" fill="#f8fafc" font-size="11" font-weight="600">-33.3%</text>
+  <text x="255" y="430" fill="#e2e8f0" font-size="11.5" text-anchor="end">tensat/nasneta</text>
+  <rect x="265" y="417" width="202.2" height="16" rx="3" fill="#38bdf8" opacity="0.88"/>
+  <rect x="265" y="420" width="154.9" height="10" rx="2" fill="#2563eb"/>
+  <text x="475.2" y="429" fill="#f8fafc" font-size="11" font-weight="600">-30.2% (50ms: -23.2%)</text>
+  <text x="255" y="460" fill="#e2e8f0" font-size="11.5" text-anchor="end">tensat/bert</text>
+  <rect x="265" y="447" width="86.8" height="16" rx="3" fill="#38bdf8" opacity="0.88"/>
+  <rect x="265" y="450" width="20.6" height="10" rx="2" fill="#2563eb"/>
+  <text x="359.8" y="459" fill="#f8fafc" font-size="11" font-weight="600">-13.0% (50ms: -3.1%)</text>
+  <text x="255" y="490" fill="#e2e8f0" font-size="11.5" text-anchor="end">rover/mcm_3_7_21_original_8iteration_egraph</text>
+  <rect x="265" y="477" width="66.0" height="16" rx="3" fill="#38bdf8" opacity="0.88"/>
+  <rect x="265" y="480" width="66.0" height="10" rx="2" fill="#2563eb"/>
+  <text x="339.0" y="489" fill="#f8fafc" font-size="11" font-weight="600">-9.9%</text>
+  <text x="255" y="520" fill="#e2e8f0" font-size="11.5" text-anchor="end">rover/mcm_3_7_21_original_9iteration_egraph</text>
+  <rect x="265" y="507" width="66.0" height="16" rx="3" fill="#38bdf8" opacity="0.88"/>
+  <rect x="265" y="510" width="66.0" height="10" rx="2" fill="#2563eb"/>
+  <text x="339.0" y="519" fill="#f8fafc" font-size="11" font-weight="600">-9.9%</text>
+  <text x="255" y="550" fill="#e2e8f0" font-size="11.5" text-anchor="end">tensat/nasrnn</text>
+  <rect x="265" y="537" width="12.9" height="16" rx="3" fill="#38bdf8" opacity="0.88"/>
+  <rect x="265" y="540" width="6.7" height="10" rx="2" fill="#2563eb"/>
+  <text x="285.9" y="549" fill="#f8fafc" font-size="11" font-weight="600">-1.9% (50ms: -1.0%)</text>
+  <text x="255" y="580" fill="#e2e8f0" font-size="11.5" text-anchor="end">tensat/resnet50</text>
+  <rect x="265" y="567" width="2.0" height="16" rx="3" fill="#38bdf8" opacity="0.88"/>
+  <rect x="265" y="570" width="2.0" height="10" rx="2" fill="#2563eb"/>
+  <text x="275.0" y="579" fill="#f8fafc" font-size="11" font-weight="600">-0.3%</text>
+  <text x="255" y="610" fill="#e2e8f0" font-size="11.5" text-anchor="end">tensat/resnet50_acyclic</text>
+  <rect x="265" y="597" width="2.0" height="16" rx="3" fill="#38bdf8" opacity="0.88"/>
+  <rect x="265" y="600" width="2.0" height="10" rx="2" fill="#2563eb"/>
+  <text x="275.0" y="609" fill="#f8fafc" font-size="11" font-weight="600">-0.2%</text>
+  <text x="24" y="660" fill="#64748b" font-size="10.5">Source: EXP-022 native Rust extraction-gym binary (Rust 1.87.0, 54/54 result.check() verified acyclic)</text>
+</svg>
